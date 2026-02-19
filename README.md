@@ -1,11 +1,11 @@
-# 🧠 Integrated Virtual Memory Management Simulator with Thrashing Detection
+# Integrated Virtual Memory Management Simulator with Thrashing Detection
 
 An interactive Operating Systems project that simulates virtual memory management using paging and page replacement algorithms.  
 The simulator provides graphical visualization, step-by-step execution, thrashing detection, and audio explanation to help understand memory behavior.
 
 ---
 
-## 🚀 Features
+## Features
 
 - Step-by-step page replacement simulation
 - Supports FIFO and LRU algorithms
@@ -18,7 +18,7 @@ The simulator provides graphical visualization, step-by-step execution, thrashin
 
 ---
 
-## 🖥️ Technologies Used
+## Technologies Used
 
 - Python 3
 - Tkinter (GUI)
@@ -27,7 +27,7 @@ The simulator provides graphical visualization, step-by-step execution, thrashin
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 1. Clone the repository
 
@@ -39,7 +39,7 @@ The simulator provides graphical visualization, step-by-step execution, thrashin
 
 ---
 
-## 📊 How the Simulator Works
+## How the Simulator Works
 
 1. Enter a reference string of page numbers  
 2. Specify number of frames  
@@ -51,7 +51,7 @@ The simulator provides graphical visualization, step-by-step execution, thrashin
 
 ---
 
-## 📚 Educational Purpose
+## Educational Purpose
 
 This project demonstrates:
 
@@ -65,7 +65,7 @@ It is intended for Operating Systems laboratory learning and demonstration.
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - Add Optimal page replacement
 - Support multi-process memory simulation
